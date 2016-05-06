@@ -1,1 +1,1 @@
-This is the custom Header
+This is the custom footer.
