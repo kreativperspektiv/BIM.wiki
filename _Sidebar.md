@@ -1,4 +1,4 @@
-Custom Side Bar
+This is the Custom Side Bar
 
 This stuff
 
