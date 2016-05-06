@@ -1,5 +1,3 @@
-This is the Custom Side Bar
+* Home
+* Defining BIM
 
-This stuff
-
-goes here
