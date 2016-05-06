@@ -1,3 +1,3 @@
-* [HOME](https://github.com/kreativperspektiv/BIM/wiki/BM-Home-Page)
+* [HOME](https://github.com/kreativperspektiv/BIM/wiki/BIM-Home-Page)
 * [Defining BIM](https://github.com/kreativperspektiv/BIM/wiki/Defining-BIM)
 
