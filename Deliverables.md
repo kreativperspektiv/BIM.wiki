@@ -3,6 +3,7 @@ Typically planning phase level of detail is low and therefore is not used in the
 
 # Design Phase Deliverables
 Design Phase Deliverables can be broken down by discipline.  Each discipline listed here are required to produce BIMs.
+
 1.  Architectural
 
 2.  Structural
