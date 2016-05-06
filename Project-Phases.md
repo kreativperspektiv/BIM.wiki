@@ -6,4 +6,4 @@ There are five project phases during the life of the project:
 4. Operations and Maintenance
 5. Decommissioning
 
-Each project phase 
+While each project phase requires different deliverables, the Project BIM is part of every phase.
