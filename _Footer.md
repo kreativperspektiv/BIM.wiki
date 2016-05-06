@@ -1,1 +1,1 @@
-This is the custom footer.
+Open BIM Guidelines
